@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>湖口國小119週年校慶：母親節前夕熱鬧登場 康乃馨傳遞溫馨感恩</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ec4899;
+      --primary-dark: #be185d;
+      --secondary: #f59e0b;
+      --accent: #22c55e;
+      --bg-base: #fffdf8;
+      --text-main: #1f2937;
+      --text-muted: #6b7280;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, sans-serif;
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 2px 2px, #f3e8ff 1px, transparent 0);
+      background-size: 32px 32px;
+      color: var(--text-main);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    .top-bar {
+      height: 8px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+      width: 100%;
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 1.25rem 5%;
+      display: flex;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    .brand {
+      font-weight: 900;
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    header.dynamic-header {
+      padding: 6rem 5% 10rem;
+      position: relative;
+      background: var(--white);
+      text-align: center;
+    }
+
+    .header-shape {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .header-shape svg {
+      position: relative;
+      display: block;
+      width: calc(150% + 1.3px);
+      height: 100px;
+    }
+
+    .header-shape .shape-fill {
+      fill: var(--bg-base);
+    }
+
+    .title-box {
+      max-width: 1080px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.5rem 1.5rem;
+      background: var(--secondary);
+      color: white;
+      font-weight: 700;
+      border-radius: 4px;
+      margin-bottom: 2rem;
+      transform: skewX(-10deg);
+      letter-spacing: 1px;
+    }
+
+    .dynamic-header h1 {
+      font-size: clamp(2rem, 8vw, 3.5rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+      color: var(--text-main);
+    }
+
+    .sub-title {
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+
+    .content-layout {
+      max-width: 1200px;
+      margin: -4rem auto 5rem;
+      padding: 0 5%;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 3rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    article.news-body {
+      background: var(--white);
+      padding: 4rem;
+      border-radius: 12px;
+      border: 1px solid #f3e8ff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    }
+
+    .article-meta {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .rich-content {
+      font-size: 1.15rem;
+    }
+
+    .rich-content p {
+      margin-bottom: 2rem;
+    }
+
+    .rich-content strong {
+      color: var(--primary-dark);
+      border-bottom: 2px solid #fbcfe8;
+    }
+
+    .featured-quote {
+      margin: 4rem 0;
+      padding: 3rem;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      border-radius: 0 50px 0 50px;
+      position: relative;
+    }
+
+    .featured-quote::before {
+      content: "“";
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      font-size: 8rem;
+      opacity: 0.18;
+      font-family: serif;
+      line-height: 1;
+    }
+
+    blockquote {
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.45;
+      position: relative;
+      margin-bottom: 1.2rem;
+    }
+
+    .cite-info {
+      text-align: right;
+      font-size: 1rem;
+      opacity: 0.92;
+    }
+
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .contact-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 12px;
+      border-top: 5px solid var(--primary);
+      box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+    }
+
+    .sidebar-heading {
+      font-size: 1.2rem;
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .contact-info-block {
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-info-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-title {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-person {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-phone {
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+    }
+
+    footer {
+      background: #111827;
+      color: #cbd5e1;
+      padding: 4rem 5% 2rem;
+      text-align: center;
+    }
+
+    .footer-title {
+      color: var(--white);
+      font-size: 1.5rem;
+      font-weight: 900;
+      margin-bottom: 1rem;
+    }
+
+    .icon {
+      width: 1.25rem;
+      height: 1.25rem;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.5;
+    }
+
+    @media (max-width: 1024px) {
+      .content-layout {
+        grid-template-columns: 1fr;
+        margin-top: -3rem;
+      }
+      article.news-body {
+        padding: 2.5rem 1.5rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      header.dynamic-header {
+        padding: 4rem 5% 8rem;
+      }
+      .article-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      blockquote {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar"></div>
+
+  <nav>
+    <div class="brand">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg>
+      湖口國小校慶新聞特報
+    </div>
+  </nav>
+
+  <header class="dynamic-header">
+    <div class="title-box">
+      <div class="badge">119TH ANNIVERSARY</div>
+      <h1>119載薪火相傳，愛在校園盛開！<br>湖口國小校慶熱鬧登場　康乃馨傳遞母親節溫馨祝福</h1>
+      <p class="sub-title">校慶歡騰 × 感恩傳情 × 親師生共築溫暖回憶</p>
+    </div>
+    <div class="header-shape">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </header>
+
+  <main class="content-layout">
+    <article class="news-body">
+      <div class="article-meta">
+        <span>發稿日期：114年＿月＿日</span>
+        <span>新聞來源：新竹縣湖口國小訊</span>
+      </div>
+
+      <div class="rich-content">
+        <p><strong>【新竹縣湖口國小訊】</strong>新竹縣湖口國民小學於母親節前一日盛大舉辦119週年校慶活動，全校師生、家長與社區來賓齊聚校園，共同參與這場兼具傳承、學習與感恩意義的年度盛會。當日活動內容豐富多元，從學生動態展演、趣味闖關、成果展示到親子互動攤位，處處可見歡笑與掌聲；而學生親手致贈康乃馨給現場母親的溫馨橋段，更為整場校慶增添濃濃感恩氣息，讓校園洋溢溫暖而動人的節慶氛圍。</p>
+
+        <p>校慶典禮一早在熱烈歡迎聲中揭開序幕，校園內外布置喜氣繽紛，處處展現119週年校慶的重要意義。學生以精神飽滿的姿態帶來精彩表演，透過舞蹈、音樂、隊形展演與班級特色活動，呈現平日學習成果與團隊默契，也讓家長及社區民眾看見湖口國小在多元教育推動上的用心。操場與各處活動區同步展開闖關體驗、益智遊戲、創意手作及學習成果展示，吸引不少親子駐足參與，校園宛如充滿教育能量與節慶氛圍的歡樂舞台。</p>
+
+        <p>除了一系列熱鬧精彩的校慶活動外，學校也特別結合母親節感恩主題，安排學生向到場母親獻上康乃馨。孩子們手捧花朵，走向母親或家中長輩，送上節日祝福與感謝話語，不少家長在收下康乃馨的同時露出感動笑容，現場氣氛溫馨感人。透過這項簡單卻真摯的行動，學生不僅在節日中學習表達感謝，也將尊親感恩的情意化為具體實踐，讓校慶活動不只是歡樂慶典，更成為一堂深具生活教育意義的課程。</p>
+
+        <div class="featured-quote">
+          <blockquote>
+            「在學校生日這一天，孩子們用康乃馨向母親表達謝意，讓歡樂的校慶更添溫度；教育不只是知識傳遞，更是在日常活動中培養感恩、尊重與關懷的能力。」
+          </blockquote>
+          <div class="cite-info">— 湖口國小校長表示</div>
+        </div>
+
+        <p>學校指出，119週年校慶不僅象徵辦學歷程的重要里程碑，也是一個凝聚親師生與社區情感的重要時刻。透過節慶活動與教育主題的結合，學生能在參與過程中體會團隊合作、認識學校歷史、展現自我能力，也能藉由感恩行動理解家庭支持的重要。尤其在母親節前夕辦理校慶，讓活動自然融入家庭教育與品格教育內涵，使孩子在歡樂情境中學會珍惜與表達。</p>
+
+        <p>當天現場除有各班與各處室規劃的精彩節目外，也同步呈現學校在閱讀教育、藝文展能、健康促進與多元學習上的推動成果。透過開放校園與親子共同參與的形式，家長能更深入了解學生平日的學習內容，社區民眾也能感受學校辦學特色與溫暖氛圍。校方表示，校慶活動不僅是慶祝，更是一種教育成果的分享與社區情感的連結，讓學校成為親師生共同成長、共同記憶的重要場域。</p>
+
+        <p>湖口國小表示，未來將持續以學生為核心，結合節慶活動、生活教育與多元課程規劃更多兼具學習與情感價值的校園活動，深化家校合作，拓展學生的學習視野與人文素養。此次119週年校慶在熱鬧與溫馨交織下圓滿落幕，不僅展現湖口國小悠久辦學傳承與充沛校園活力，也讓一朵朵康乃馨成為孩子感謝母親、傳遞愛意的最佳象徵，為今年母親節前夕寫下溫暖而難忘的一頁。</p>
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <div class="contact-card">
+        <div class="sidebar-heading">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.27-2.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          採訪洽詢
+        </div>
+
+        <div class="contact-info-block">
+          <span class="contact-title">校慶活動承辦單位</span>
+          <div class="contact-person">＿＿處 ＿＿主任</div>
+          <div class="contact-phone">電話：＿＿＿＿＿＿＿＿ #＿＿＿</div>
+        </div>
+
+        <div class="contact-info-block">
+          <span class="contact-title">活動承辦人</span>
+          <div class="contact-person">＿＿老師</div>
+          <div class="contact-phone">電話：＿＿＿＿＿＿＿＿ #＿＿＿</div>
+        </div>
+
+        <div class="contact-info-block">
+          <span class="contact-title">新聞聯絡人</span>
+          <div class="contact-person">＿＿主任</div>
+          <div class="contact-phone">電話：＿＿＿＿＿＿＿＿ #＿＿＿</div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-title">新竹縣湖口國民小學</div>
+    <p>119週年校慶暨母親節感恩活動新聞稿</p>
+    <div style="margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;">
+      &copy; 114 湖口國小｜校園新聞發布頁
+    </div>
+  </footer>
+
+</body>
+</html>
